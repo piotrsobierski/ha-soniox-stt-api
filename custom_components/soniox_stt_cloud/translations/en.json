@@ -1,0 +1,82 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Device is already configured",
+            "reconfigure_successful": "Reconfigured",
+            "reconfigure_failed": "Reconfiguration failed"
+        },
+        "error": {
+            "invalid_api_key": "Invalid API Key",
+            "connection_error": "Could not connect to Soniox API"
+        },
+        "step": {
+            "user": {
+                "data": {
+                    "source": "API Provider"
+                }
+            },
+            "soniox": {
+                "data": {
+                    "name": "Name",
+                    "api_key": "API key",
+                    "model": "Model",
+                    "language_hints": "Language hints (comma-separated)",
+                    "prompt": "Context prompt (Optional)",
+                    "speaker_diarization": "Enable speaker diarization",
+                    "enable_endpoint_detection": "Enable endpoint detection"
+                },
+                "data_description": {
+                    "language_hints": "Comma-separated language codes to guide recognition (e.g. en,pl)",
+                    "prompt": "Context can be used to improve speech recognition of domain-specific terms.\nExample: open, close, Chat GPT-3, DALL-E"
+                }
+            },
+            "reconfigure": {
+                "data": {
+                    "name": "Name",
+                    "api_key": "API key (Optional)",
+                    "model": "Model",
+                    "language_hints": "Language hints (comma-separated)",
+                    "prompt": "Context prompt (Optional)",
+                    "speaker_diarization": "Enable speaker diarization",
+                    "enable_endpoint_detection": "Enable endpoint detection"
+                },
+                "data_description": {
+                    "language_hints": "Comma-separated language codes to guide recognition (e.g. en,pl)",
+                    "prompt": "Context can be used to improve speech recognition of domain-specific terms.\nExample: open, close, Chat GPT-3, DALL-E"
+                }
+            }
+        }
+    },
+    "options": {
+        "abort": {
+            "already_configured": "Device is already configured",
+            "reconfigure_successful": "Reconfigured",
+            "reconfigure_failed": "Reconfiguration failed"
+        },
+        "error": {
+            "invalid_api_key": "Invalid API Key",
+            "connection_error": "Could not connect to Soniox API"
+        },
+        "step": {
+            "init": {
+                "data": {
+                    "model": "Model",
+                    "language_hints": "Language hints (comma-separated)",
+                    "prompt": "Context prompt (Optional)",
+                    "speaker_diarization": "Enable speaker diarization",
+                    "enable_endpoint_detection": "Enable endpoint detection",
+                    "endpoint_latency_level": "Endpoint latency level",
+                    "endpoint_sensitivity": "Endpoint sensitivity",
+                    "max_endpoint_delay_ms": "Max endpoint delay (ms)"
+                },
+                "data_description": {
+                    "language_hints": "Comma-separated language codes to guide recognition (e.g. en,pl)",
+                    "prompt": "Context can be used to improve speech recognition of domain-specific terms.\nExample: open, close, Chat GPT-3, DALL-E",
+                    "endpoint_latency_level": "How aggressively to detect endpoints (0=conservative, 3=aggressive)",
+                    "endpoint_sensitivity": "Endpoint detection sensitivity (-1.0 to 1.0)",
+                    "max_endpoint_delay_ms": "Maximum delay before forcing an endpoint"
+                }
+            }
+        }
+    }
+}

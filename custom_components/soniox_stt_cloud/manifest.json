@@ -1,0 +1,17 @@
+{
+  "domain": "soniox_stt_cloud",
+  "name": "Soniox STT Cloud",
+  "codeowners": [
+    "@piotr"
+  ],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/piotr/ha-soniox-stt-api",
+  "homekit": {},
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/piotr/ha-soniox-stt-api/issues",
+  "requirements": [],
+  "ssdp": [],
+  "version": "1.0.0",
+  "zeroconf": []
+}
